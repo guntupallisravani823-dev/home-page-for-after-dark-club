@@ -12,7 +12,7 @@ const bricolage = Bricolage_Grotesque({
 })
 
 export const metadata: Metadata = {
-  title: "After Dark — Look up. There's plenty going on.",
+  title: "After Dark — Look up. The sky's waiting.",
   description:
     "We meet to find planets, constellations and the Moon's craters. Beginners are welcome, and no telescope is needed.",
   generator: 'v0.app',
