@@ -6,7 +6,7 @@ export function Hero() {
       <StarSky />
       <div className="hero-copy">
         <h1>
-          Look up. <span>There&rsquo;s plenty going on.</span>
+          Look up. <span>The sky&rsquo;s waiting.</span>
         </h1>
         <p className="tagline">New stargazers welcome.</p>
       </div>
