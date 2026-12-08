@@ -1,10 +1,20 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
+import { Bricolage_Grotesque, Geist } from 'next/font/google'
 import './globals.css'
+import './after-dark.css'
+
+const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
+const bricolage = Bricolage_Grotesque({
+  subsets: ['latin'],
+  weight: ['600', '800'],
+  variable: '--font-bricolage',
+})
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: "After Dark — Look up. There's plenty going on.",
+  description:
+    "We meet to find planets, constellations and the Moon's craters. Beginners are welcome, and no telescope is needed.",
   generator: 'v0.app',
   icons: {
     icon: [
@@ -26,11 +36,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'dark',
+  themeColor: '#0B1530',
 }
 
 export default function RootLayout({
@@ -39,7 +46,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${geist.variable} ${bricolage.variable} bg-background`}>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
